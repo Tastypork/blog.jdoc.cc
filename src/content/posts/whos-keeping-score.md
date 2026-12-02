@@ -17,7 +17,7 @@ Who's keeping score? That is the title I gave this study, the third week in our 
 
 <figure aria-label="Study video" style="margin: 0;">
   <div style="position: relative; width: 100%; aspect-ratio: 16 / 9; background: #292929; color: #ffffff; overflow: hidden;">
-    <iframe src="https://www.youtube.com/embed/oaRnwc6i5QQ" title="Who's Keeping Score (Matthew 18:21-35; Luke 7:36-50; Luke 15:11-32). December 1, 2026 Bible study" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+    <iframe src="https://www.youtube.com/embed/GJQuNXj9law" title="Who's Keeping Score (Matthew 18:21-35; Luke 7:36-50; Luke 15:11-32). December 1, 2026 Bible study" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
   </div>
   <figcaption style="margin-top: 0.65rem; color: #a2a2a2; font-size: 0.8125rem; line-height: 1.5;">December 1, 2026. Week three of the parables series: the unforgiving servant, the two debtors, and the father and the lost son.</figcaption>
 </figure>
